@@ -1,0 +1,17 @@
+C:\Users\RodelinDev\Desktop\Developer Projects\6. ASP .NET CORE\SuperMarketReports\src\Infraestructure\Persistence\bin\Debug\net10.0\Persistence.deps.json
+C:\Users\RodelinDev\Desktop\Developer Projects\6. ASP .NET CORE\SuperMarketReports\src\Infraestructure\Persistence\bin\Debug\net10.0\Persistence.runtimeconfig.json
+C:\Users\RodelinDev\Desktop\Developer Projects\6. ASP .NET CORE\SuperMarketReports\src\Infraestructure\Persistence\bin\Debug\net10.0\Persistence.dll
+C:\Users\RodelinDev\Desktop\Developer Projects\6. ASP .NET CORE\SuperMarketReports\src\Infraestructure\Persistence\bin\Debug\net10.0\Persistence.pdb
+C:\Users\RodelinDev\Desktop\Developer Projects\6. ASP .NET CORE\SuperMarketReports\src\Infraestructure\Persistence\bin\Debug\net10.0\Domain.dll
+C:\Users\RodelinDev\Desktop\Developer Projects\6. ASP .NET CORE\SuperMarketReports\src\Infraestructure\Persistence\bin\Debug\net10.0\Domain.pdb
+C:\Users\RodelinDev\Desktop\Developer Projects\6. ASP .NET CORE\SuperMarketReports\src\Infraestructure\Persistence\obj\Debug\net10.0\Persistence.csproj.AssemblyReference.cache
+C:\Users\RodelinDev\Desktop\Developer Projects\6. ASP .NET CORE\SuperMarketReports\src\Infraestructure\Persistence\obj\Debug\net10.0\Persistence.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\RodelinDev\Desktop\Developer Projects\6. ASP .NET CORE\SuperMarketReports\src\Infraestructure\Persistence\obj\Debug\net10.0\Persistence.AssemblyInfoInputs.cache
+C:\Users\RodelinDev\Desktop\Developer Projects\6. ASP .NET CORE\SuperMarketReports\src\Infraestructure\Persistence\obj\Debug\net10.0\Persistence.AssemblyInfo.cs
+C:\Users\RodelinDev\Desktop\Developer Projects\6. ASP .NET CORE\SuperMarketReports\src\Infraestructure\Persistence\obj\Debug\net10.0\Persistence.csproj.CoreCompileInputs.cache
+C:\Users\RodelinDev\Desktop\Developer Projects\6. ASP .NET CORE\SuperMarketReports\src\Infraestructure\Persistence\obj\Debug\net10.0\Persiste.61C28332.Up2Date
+C:\Users\RodelinDev\Desktop\Developer Projects\6. ASP .NET CORE\SuperMarketReports\src\Infraestructure\Persistence\obj\Debug\net10.0\Persistence.dll
+C:\Users\RodelinDev\Desktop\Developer Projects\6. ASP .NET CORE\SuperMarketReports\src\Infraestructure\Persistence\obj\Debug\net10.0\refint\Persistence.dll
+C:\Users\RodelinDev\Desktop\Developer Projects\6. ASP .NET CORE\SuperMarketReports\src\Infraestructure\Persistence\obj\Debug\net10.0\Persistence.pdb
+C:\Users\RodelinDev\Desktop\Developer Projects\6. ASP .NET CORE\SuperMarketReports\src\Infraestructure\Persistence\obj\Debug\net10.0\Persistence.genruntimeconfig.cache
+C:\Users\RodelinDev\Desktop\Developer Projects\6. ASP .NET CORE\SuperMarketReports\src\Infraestructure\Persistence\obj\Debug\net10.0\ref\Persistence.dll

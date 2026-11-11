@@ -1,0 +1,11 @@
+C:\Users\RodelinDev\Desktop\Developer Projects\6. ASP .NET CORE\SuperMarketReports\src\Aplication.Contracts\bin\Debug\net10.0\Aplication.Contracts.deps.json
+C:\Users\RodelinDev\Desktop\Developer Projects\6. ASP .NET CORE\SuperMarketReports\src\Aplication.Contracts\bin\Debug\net10.0\Aplication.Contracts.dll
+C:\Users\RodelinDev\Desktop\Developer Projects\6. ASP .NET CORE\SuperMarketReports\src\Aplication.Contracts\bin\Debug\net10.0\Aplication.Contracts.pdb
+C:\Users\RodelinDev\Desktop\Developer Projects\6. ASP .NET CORE\SuperMarketReports\src\Aplication.Contracts\obj\Debug\net10.0\Aplication.Contracts.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\RodelinDev\Desktop\Developer Projects\6. ASP .NET CORE\SuperMarketReports\src\Aplication.Contracts\obj\Debug\net10.0\Aplication.Contracts.AssemblyInfoInputs.cache
+C:\Users\RodelinDev\Desktop\Developer Projects\6. ASP .NET CORE\SuperMarketReports\src\Aplication.Contracts\obj\Debug\net10.0\Aplication.Contracts.AssemblyInfo.cs
+C:\Users\RodelinDev\Desktop\Developer Projects\6. ASP .NET CORE\SuperMarketReports\src\Aplication.Contracts\obj\Debug\net10.0\Aplication.Contracts.csproj.CoreCompileInputs.cache
+C:\Users\RodelinDev\Desktop\Developer Projects\6. ASP .NET CORE\SuperMarketReports\src\Aplication.Contracts\obj\Debug\net10.0\Aplication.Contracts.dll
+C:\Users\RodelinDev\Desktop\Developer Projects\6. ASP .NET CORE\SuperMarketReports\src\Aplication.Contracts\obj\Debug\net10.0\refint\Aplication.Contracts.dll
+C:\Users\RodelinDev\Desktop\Developer Projects\6. ASP .NET CORE\SuperMarketReports\src\Aplication.Contracts\obj\Debug\net10.0\Aplication.Contracts.pdb
+C:\Users\RodelinDev\Desktop\Developer Projects\6. ASP .NET CORE\SuperMarketReports\src\Aplication.Contracts\obj\Debug\net10.0\ref\Aplication.Contracts.dll
