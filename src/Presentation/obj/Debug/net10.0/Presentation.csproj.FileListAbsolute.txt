@@ -9,3 +9,11 @@ C:\Users\RodelinDev\Desktop\Developer Projects\6. ASP .NET CORE\SuperMarketRepor
 C:\Users\RodelinDev\Desktop\Developer Projects\6. ASP .NET CORE\SuperMarketReports\src\Presentation\obj\Debug\net10.0\refint\Presentation.dll
 C:\Users\RodelinDev\Desktop\Developer Projects\6. ASP .NET CORE\SuperMarketReports\src\Presentation\obj\Debug\net10.0\Presentation.pdb
 C:\Users\RodelinDev\Desktop\Developer Projects\6. ASP .NET CORE\SuperMarketReports\src\Presentation\obj\Debug\net10.0\ref\Presentation.dll
+C:\Users\RodelinDev\Desktop\Developer Projects\6. ASP .NET CORE\SuperMarketReports\src\Presentation\obj\Debug\net10.0\Presentation.sourcelink.json
+C:\Users\RodelinDev\Desktop\Developer Projects\6. ASP .NET CORE\SuperMarketReports\src\Presentation\obj\Debug\net10.0\Presenta.BC777DBE.Up2Date
+C:\Users\RodelinDev\Desktop\Developer Projects\6. ASP .NET CORE\SuperMarketReports\src\Presentation\obj\Debug\net10.0\Presentation.csproj.AssemblyReference.cache
+C:\Users\RodelinDev\Desktop\Developer Projects\6. ASP .NET CORE\SuperMarketReports\src\Presentation\bin\Debug\net10.0\Presentation.runtimeconfig.json
+C:\Users\RodelinDev\Desktop\Developer Projects\6. ASP .NET CORE\SuperMarketReports\src\Presentation\bin\Debug\net10.0\Presentation.runtimeconfig.dev.json
+C:\Users\RodelinDev\Desktop\Developer Projects\6. ASP .NET CORE\SuperMarketReports\src\Presentation\bin\Debug\net10.0\Shared.dll
+C:\Users\RodelinDev\Desktop\Developer Projects\6. ASP .NET CORE\SuperMarketReports\src\Presentation\bin\Debug\net10.0\Shared.pdb
+C:\Users\RodelinDev\Desktop\Developer Projects\6. ASP .NET CORE\SuperMarketReports\src\Presentation\obj\Debug\net10.0\Presentation.genruntimeconfig.cache

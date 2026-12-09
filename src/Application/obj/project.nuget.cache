@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "fbEUe672JZs=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\RodelinDev\\Desktop\\Developer Projects\\6. ASP .NET CORE\\SuperMarketReports\\src\\Application\\Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\RodelinDev\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.15\\microsoft.extensions.dependencyinjection.abstractions.10.0.15.nupkg.sha512"
+  ],
+  "logs": []
+}

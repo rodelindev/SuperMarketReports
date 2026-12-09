@@ -6,8 +6,8 @@ public class Ingress : EntityBase<int>
 {
     public int ProviderId { get; set; }
     public Provider Provider { get; set; } = null!;
-    public int UserDataId { get; set; }
-    public UserData UserData { get; set; } = null!;
+    public int UserId { get; set; }
+    public User User { get; set; } = null!;
     public DateTime DateTime { get; set; }
     public decimal Total { get; set; }
     public decimal Tax { get; set; }

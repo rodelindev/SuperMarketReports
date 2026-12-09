@@ -43,3 +43,17 @@ C:\Users\RodelinDev\Desktop\Developer Projects\6. ASP .NET CORE\SuperMarketRepor
 C:\Users\RodelinDev\Desktop\Developer Projects\6. ASP .NET CORE\SuperMarketReports\SuperMarketReportsCore\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
 C:\Users\RodelinDev\Desktop\Developer Projects\6. ASP .NET CORE\SuperMarketReports\SuperMarketReportsCore\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
 C:\Users\RodelinDev\Desktop\Developer Projects\6. ASP .NET CORE\SuperMarketReports\SuperMarketReportsCore\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\RodelinDev\Desktop\Developer Projects\6. ASP .NET CORE\SuperMarketReports\SuperMarketReportsCore\bin\Debug\net10.0\SuperMarketReportsCore.staticwebassets.runtime.json
+C:\Users\RodelinDev\Desktop\Developer Projects\6. ASP .NET CORE\SuperMarketReports\SuperMarketReportsCore\bin\Debug\net10.0\SuperMarketReportsCore.runtimeconfig.dev.json
+C:\Users\RodelinDev\Desktop\Developer Projects\6. ASP .NET CORE\SuperMarketReports\SuperMarketReportsCore\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.lib.module.js
+C:\Users\RodelinDev\Desktop\Developer Projects\6. ASP .NET CORE\SuperMarketReports\SuperMarketReportsCore\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.js
+C:\Users\RodelinDev\Desktop\Developer Projects\6. ASP .NET CORE\SuperMarketReports\SuperMarketReportsCore\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.Config.js
+C:\Users\RodelinDev\Desktop\Developer Projects\6. ASP .NET CORE\SuperMarketReports\SuperMarketReportsCore\obj\Debug\net10.0\HotReload\browser-tools-key.public.json
+C:\Users\RodelinDev\Desktop\Developer Projects\6. ASP .NET CORE\SuperMarketReports\SuperMarketReportsCore\obj\Debug\net10.0\HotReload\browser-tools-key.private.json
+C:\Users\RodelinDev\Desktop\Developer Projects\6. ASP .NET CORE\SuperMarketReports\SuperMarketReportsCore\obj\Debug\net10.0\SuperMarketReportsCore.sourcelink.json
+C:\Users\RodelinDev\Desktop\Developer Projects\6. ASP .NET CORE\SuperMarketReports\SuperMarketReportsCore\obj\Debug\net10.0\jsmodules\jsmodules.build.manifest.json
+C:\Users\RodelinDev\Desktop\Developer Projects\6. ASP .NET CORE\SuperMarketReports\SuperMarketReportsCore\obj\Debug\net10.0\scopedcss\scopedcss.cache
+C:\Users\RodelinDev\Desktop\Developer Projects\6. ASP .NET CORE\SuperMarketReports\SuperMarketReportsCore\obj\Debug\net10.0\compressed\1wpfcvp604-{0}-tchfgznwy8-tchfgznwy8.gz
+C:\Users\RodelinDev\Desktop\Developer Projects\6. ASP .NET CORE\SuperMarketReports\SuperMarketReportsCore\obj\Debug\net10.0\compressed\omqxqbj05p-{0}-mxz0hl2ypz-mxz0hl2ypz.gz
+C:\Users\RodelinDev\Desktop\Developer Projects\6. ASP .NET CORE\SuperMarketReports\SuperMarketReportsCore\obj\Debug\net10.0\compressed\4jbs37jjzl-{0}-v1vy2to33n-v1vy2to33n.gz
+C:\Users\RodelinDev\Desktop\Developer Projects\6. ASP .NET CORE\SuperMarketReports\SuperMarketReportsCore\obj\Debug\net10.0\compressed\qxk7ltv3f9-{0}-ysew0n4kjn-ysew0n4kjn.gz

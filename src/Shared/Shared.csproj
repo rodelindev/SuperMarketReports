@@ -9,6 +9,7 @@
     <ItemGroup>
       <Folder Include="Dtos\Request\" />
       <Folder Include="Dtos\Response\" />
+      <Folder Include="Mapper\" />
     </ItemGroup>
 
 </Project>
